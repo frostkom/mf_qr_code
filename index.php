@@ -3,7 +3,7 @@
 Plugin Name: MF QR Code
 Plugin URI: https://github.com/frostkom/mf_qr_code
 Description: Add support for creating QR codes
-Version: 1.1.6
+Version: 1.1.7
 Licence: GPLv2 or later
 Author: Martin Fors
 Author URI: https://martinfors.se
