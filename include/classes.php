@@ -2,7 +2,7 @@
 
 class mf_qr_code
 {
-	var $post_type = __CLASS__;
+	public $post_type = __CLASS__;
 
 	function __construct(){}
 
