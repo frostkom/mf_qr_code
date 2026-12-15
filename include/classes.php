@@ -351,8 +351,6 @@ class mf_qr_code
 			$json_output['error'] = __("I could not create the QR code for you", 'lang_qr_code');
 		}
 
-		header("Content-Type: application/json");
-		echo json_encode($json_output);
-		die();
+		wp_send_json($json_output);
 	}
 }
